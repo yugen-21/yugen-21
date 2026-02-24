@@ -6,7 +6,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=I+build+AI-native+products+from+scratch;I+love+RAG%2C+recommendation+engines+%26+data+pipelines;React+%2B+FastAPI%2FGo+%2B+Postgres+is+my+happy+place" alt="Typing SVG" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=1000&lines=I+love+building+products+from+0+to+1;From+market+research+and+competitor+analysis+to+feature+scoping"
+    alt="Typing SVG"
+  />
 </p>
 
 ---
