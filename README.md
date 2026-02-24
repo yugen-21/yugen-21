@@ -26,18 +26,19 @@ I like taking messy data + product ideas and turning them into something people 
 
 ## 🚀 Featured Projects
 
-### 🛍️ Shelvefy — AI-Powered Retail Shelf / Venue Recommendation
+### 🛍️ [Shelvefy](https://dev.shelvefy.com) — AI-Powered Retail Shelf / Venue Recommendation
 Helps brands discover the best retail venues/shelf opportunities using data + ranking.
 
 **What I worked on**
 - Built semantic search and recommendation workflows
+- UI and REST APIs
 - Curated + enriched retail/shop datasets
 - Used embeddings / pgvector for matching
 - Contributed to feature scoping and product direction
 
 ---
 
-### 📍 Adloom — Billboard Recommendation + Intelligence Engine
+### 📍[Adloom](https://adloom.ai) — Billboard Recommendation + Intelligence Engine
 A platform for discovering and ranking billboard opportunities for ad campaigns.
 
 **What I worked on**
@@ -108,10 +109,12 @@ I also love the product side of engineering:
 
 ## 📌 Other Projects I’m Proud Of
 
-- 🏥 **Medibase** — Secure medical file management + sharing
-- 🗳️ **VoteChain** — Blockchain-based voting system
-- 🏫 **Hostel Outpass System** — University hostel outpass digitisation 
-- 🏢 **Deals24 (MVP)** — Distressed asset marketplace MVP (UAE use case)
+## 📌 Other Projects I’m Proud Of
+
+- 🏢 **[Deals24 (MVP)](https://deals24.ai)** — Distressed asset marketplace MVP (UAE use case)
+- 🏥 **[Medibase](https://github.com/yugen-21/Medibase)** — Secure medical file management + sharing  
+- 🗳️ **[VoteChain](https://github.com/smruthi49/VoteChain)** — Blockchain-based voting system  
+- 🏫 **[Hostel Outpass System](https://github.com/yugen-21/Out-pass-system-student-dashboard)** — University hostel outpass digitisation  
 
 ---
 
