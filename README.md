@@ -112,8 +112,6 @@ I also love the product side of engineering:
 
 ## 📌 Other Projects I’m Proud Of
 
-## 📌 Other Projects I’m Proud Of
-
 - 🏢 **[Deals24 (MVP)](https://deals24.ai)** — Distressed asset marketplace MVP (UAE use case)
 - 🏥 **[Medibase](https://github.com/yugen-21/Medibase)** — Secure medical file management + sharing  
 - 🗳️ **[VoteChain](https://github.com/smruthi49/VoteChain)** — Blockchain-based voting system  
